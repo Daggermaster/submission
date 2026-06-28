@@ -17,3 +17,5 @@ function result(sentences) {
 }
 
 console.log(result(sentences));
+
+23
